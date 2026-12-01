@@ -164,6 +164,8 @@
         method: "POST",
         headers: {
           "Content-Type": "application/json",
+          // La función vive en el esquema database_app (no en public).
+          "Content-Profile": "database_app",
           apikey: SUPABASE_ANON_KEY,
           Authorization: "Bearer " + SUPABASE_ANON_KEY,
         },
